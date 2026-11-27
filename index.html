@@ -99,7 +99,13 @@
 
       function refresh() {}
 
-      function showSummary() {}
+      function showSummary() {
+        let summary = showReportByStatus(tasks);
+        document.getElementById("reportArea").innerHTML =
+          "Not started: " + summary.notStarted + "<br>" +
+          "In progress: " + summary.inProgress + "<br>" +
+          "Done: " + summary.done;
+      }
       
     </script>
     <!-- JavaScript-tiedostot -->

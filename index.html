@@ -85,8 +85,16 @@
     <script>
       let tasks = [];
 
-      function insertTask() {}
-
+      function insertTask() {
+        const input = document.getElementById("taskName");
+        const taskName = input.value.trim();
+        if (taskName) {
+          addTask(taskName);
+          input.value = "";
+          refresh();
+        }
+      }
+      
       function updateTaskInformation() {}
 
       function refresh() {}

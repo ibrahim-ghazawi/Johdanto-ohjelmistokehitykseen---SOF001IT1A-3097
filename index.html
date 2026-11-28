@@ -62,7 +62,7 @@
       <div id="tasksList">Tasks are...</div>
     </section>
 
-    <!-- Päivitetään tehtävää-->
+    <!-- Päivitetään tehtävää--> 
     <section>
       <h2>Update task</h2>
       <input type="text" id="updateTaskName" placeholder="Give task name" />
@@ -95,7 +95,15 @@
         }
       }
       
-      function updateTaskInformation() {}
+      function updateTaskInformation() {
+        const taskName = document.getElementById("updateTaskName").value.trim();
+        const newStatus = document.getElementById("newStatus").value;
+        if (taskName) {
+          updateTask(taskName, newStatus);
+          document.getElementById("updateTaskName").value = "";
+          refresh();
+        }
+      }
 
       function refresh() {}
 

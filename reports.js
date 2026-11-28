@@ -9,7 +9,7 @@ function showReportByStatus(allTasks) {
   let done = 0;
 
   for (let i = 0; i < allTasks.length; i++) {
-    let status = allTasks[i][1].toLowerCase();
+    let status = allTasks[i].status.toLowerCase();
 
     if (status === "not started") {
       notStarted++;

@@ -95,7 +95,15 @@
         }
       }
       
-      function updateTaskInformation() {}
+      function updateTaskInformation() {
+        const taskName = document.getElementById("updateTaskName").value.trim();
+        const newStatus = document.getElementById("newStatus").value;
+        if (taskName) {
+          updateTask(taskName, newStatus);
+          document.getElementById("updateTaskName").value = "";
+          refresh();
+        }
+      }
 
       function refresh() {}
 

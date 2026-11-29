@@ -12,6 +12,10 @@ The application allows users to add tasks, update their status, view all tasks, 
 - Record creation and update times
 - Display task counts and a progress message
 
+## Live demo
+
+[Open the app on GitHub Pages](https://ibrahim-ghazawi.github.io/Johdanto-ohjelmistokehitykseen---SOF001IT1A-3097/)
+
 ## Getting started
 
 No installation or build step is required.

@@ -107,6 +107,8 @@
           updateTask(taskName, newStatus);
           document.getElementById("updateTaskName").value = "";
           refresh();
+        } else if (!taskName) {
+          alert("Please provide a task name to update.");
         }
       }
 

@@ -1,6 +1,6 @@
 # Task management
 
-A simple browser-based task management application created for the course **Johdanto ohjelmistokehitykseen** (SOF001IT1A-3097).
+A simple browser-based task management application 
 
 The application allows users to add tasks, update their status, view all tasks, and display a summary of task progress.
 

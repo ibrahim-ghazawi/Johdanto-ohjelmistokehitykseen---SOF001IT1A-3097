@@ -97,7 +97,9 @@
           addTask(taskName);
           input.value = "";
           refresh();
-        }
+        } else if (!taskName) {
+          alert("Please provide a task name to update.");
+      }
       }
       
       function updateTaskInformation() {
@@ -107,6 +109,8 @@
           updateTask(taskName, newStatus);
           document.getElementById("updateTaskName").value = "";
           refresh();
+        } else if (!taskName) {
+          alert("Please provide a task name to update.");
         }
       }
 
